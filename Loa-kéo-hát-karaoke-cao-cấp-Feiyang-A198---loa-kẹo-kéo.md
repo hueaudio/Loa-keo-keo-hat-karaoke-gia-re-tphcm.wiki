@@ -1,5 +1,7 @@
 **FEIYANG** là chiếc **loa kéo di động** đang được khách tin cần đến trên thị phần loa kéo vượt trội với chất lượng âm thanh lý tưởng . cộng phổ thông mẫu mã đa dang cho bạn diện tích lớn sự tinh lọc phù hớn mang cá nhân . Đáp ứng nhu cầu của khách hàng chi tiêu và sử dụng chiếm lĩnh công suất bự quy mô chuyên nghiệp loa vali kéo Feiyang cho ra mắt loa kéo cao cấp Feiyang A198 công suất lớn.
+
 ![](http://www.hanguyenaudio.com/resources//resources/upload/2016/11/feiyang%20a198/ban-Loa-vali-keo-di-dong-feiyang-a198.jpg)
+
 ## Thông tin sản phẩm Loa karaoke di động cao cấp Feiyang A198
 
 * Model : Feiyang A198
@@ -16,17 +18,27 @@
 * Nguồn sạc loa : 220V
 * Hỗ trợ 4 LINE IN cho nhạc cụ : với
 * Jack 6.5mm : Jack cắm micro và guitar
-Khoảng phương pháp Bluetooth : 8 – 10 m
-Bảo hành loa : 12 tháng (lỗi kỹ thuật)
+* Khoảng phương pháp Bluetooth : 8 – 10 m
+* Bảo hành loa : 12 tháng (lỗi kỹ thuật)
+
 ![](http://www.hanguyenaudio.com/resources//resources/upload/2016/11/feiyang%20a198/Loa-keo-feiyang-a198-hcm.jpg)
+
 Loa kéo Feiyang A198 là chiếc **loa kéo di động cao cấp công suất khủng** công suất cần đến tối đa lên cho 800W, với chất lượng âm thanh cực bắt buộc chăng nhờ cải tiến mới về kỹ thuật cho hát karaoke hay có âm chuẩn, cho nghe to rõ dàng. cộng bộ điều chỉnh loa bề-ngoài giỏi EQ điều chỉnh 7 kênh bài bản cho phép điều chỉnh âm thanh chắc chắn sở hữu phân mục nhạc cũng như tông giọng. dịch vụ nhu cầu hát karaoke da dạng chưa chi hát karaoke đơi đôi **loa kéo hát karaoke feiyang a198** cho phép hát karaoke top nhóm với 4 ổ cắm micro cộng với chậm trễ tiến hành là 4 nút điều chỉnh micro trật cho phép điều chỉnh riêng giỏi .
+
 ![](http://www.hanguyenaudio.com/resources//resources/upload/2016/11/feiyang%20a198/Loa-vali-keo-di-dong-hat-karaoke-feiyang-a198-hcm.jpg)
+
 cần đến cổng bluetooth cho loa dễ dàng sử dụng hát karaoke nghe nhạc bằng cách thức kết nối với các đồ vật di động mau chóng chỉ cần bật bluetooth loa sẽ tự động kết nối mang điện thoại di động, máy tính bảng, laptop… bên cạnh đó loa kéo còn sở hữu thể hát karaoke bằng micro không dây tiện lợi đi lại , biểu diễn ca khúc thả sức . không những thế loa còn gồm nút chú trọng micro cho phép tiêu dùng mico lúc đang phát nhạc lúc bật tính năng này loa sẽ tự động nhỏ nhạc lại cho micro phát ra thường được tiêu dùng trong các hội thảo.
+
 ![](http://www.hanguyenaudio.com/resources//resources/upload/2016/11/feiyang%20a198/ban-Loa-vali-keo-di-dong-feiyang-a198-hcm.jpg)
+
 Cũng như những cái **loa kéo** khác biểu tượng Feiyang mang ổ cắm USB, thẻ nhớ Jack cắm nhạc cụ, cho bạn nghe nhạc hát karaoke tiện lợi. với bề ngoài mới lạ đẳng cấp cùng bộ điều chỉnh âm thanh ngay trên quan tài loa cho việc điểu chỉnh dễ dàng . vận dụng kỹ thuật mới tiết kiệm năng lượng cho thời kì dùng liên tiếp lên tới 8 giờ không chỉ có vậy còn có thể dùng bình ắc quy trong trường hợp hết pin chưa gồm nguồn điện trực tiếp tiện lợi cho các hàng ngũ phượt, dã ngoại ngoài trời.
+
 ![](http://www.hanguyenaudio.com/resources//resources/upload/2016/11/feiyang%20a198/Loa-vali-keo-feiyang-a198-hcm.jpg)
+
 chiết khấu sốc cuối năm Hà Nguyễn Audio khuyến mại gần như những mặt hàng, cộng tặng kèm phổ biến quà bộ quà tặng kèm theo đáng giá như micro cao cấp,usb dịch vụ nhiều năm kinh nghiệm tận tình giao hàng tận nơi tphcm mua bán buôn lẻ trên toàn quốc.
+
 ![](http://www.hanguyenaudio.com/resources//resources/upload/2016/11/feiyang%20a198/Loa-vali-keo-di-dong-hat-karaoke-feiyang-a198-chinh-hang.jpg)
+
 Tham khảo : http://www.hanguyenaudio.com/loa-keo-keo-631c.html
 ## Thông tin liên hệ mua loa kẹo kéo cao cấp A198
  
