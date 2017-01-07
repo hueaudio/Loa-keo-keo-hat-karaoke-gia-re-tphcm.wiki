@@ -18,12 +18,15 @@
 * Jack 6.5mm : Jack cắm micro và guitar
 Khoảng phương pháp Bluetooth : 8 – 10 m
 Bảo hành loa : 12 tháng (lỗi kỹ thuật)
-
+![](http://www.hanguyenaudio.com/resources//resources/upload/2016/11/feiyang%20a198/Loa-keo-feiyang-a198-hcm.jpg)
 Loa kéo Feiyang A198 là chiếc **loa kéo di động cao cấp công suất khủng** công suất cần đến tối đa lên cho 800W, với chất lượng âm thanh cực bắt buộc chăng nhờ cải tiến mới về kỹ thuật cho hát karaoke hay có âm chuẩn, cho nghe to rõ dàng. cộng bộ điều chỉnh loa bề-ngoài giỏi EQ điều chỉnh 7 kênh bài bản cho phép điều chỉnh âm thanh chắc chắn sở hữu phân mục nhạc cũng như tông giọng. dịch vụ nhu cầu hát karaoke da dạng chưa chi hát karaoke đơi đôi **loa kéo hát karaoke feiyang a198** cho phép hát karaoke top nhóm với 4 ổ cắm micro cộng với chậm trễ tiến hành là 4 nút điều chỉnh micro trật cho phép điều chỉnh riêng giỏi .
+![](http://www.hanguyenaudio.com/resources//resources/upload/2016/11/feiyang%20a198/Loa-vali-keo-di-dong-hat-karaoke-feiyang-a198-hcm.jpg)
 cần đến cổng bluetooth cho loa dễ dàng sử dụng hát karaoke nghe nhạc bằng cách thức kết nối với các đồ vật di động mau chóng chỉ cần bật bluetooth loa sẽ tự động kết nối mang điện thoại di động, máy tính bảng, laptop… bên cạnh đó loa kéo còn sở hữu thể hát karaoke bằng micro không dây tiện lợi đi lại , biểu diễn ca khúc thả sức . không những thế loa còn gồm nút chú trọng micro cho phép tiêu dùng mico lúc đang phát nhạc lúc bật tính năng này loa sẽ tự động nhỏ nhạc lại cho micro phát ra thường được tiêu dùng trong các hội thảo.
+![](http://www.hanguyenaudio.com/resources//resources/upload/2016/11/feiyang%20a198/ban-Loa-vali-keo-di-dong-feiyang-a198-hcm.jpg)
 Cũng như những cái **loa kéo** khác biểu tượng Feiyang mang ổ cắm USB, thẻ nhớ Jack cắm nhạc cụ, cho bạn nghe nhạc hát karaoke tiện lợi. với bề ngoài mới lạ đẳng cấp cùng bộ điều chỉnh âm thanh ngay trên quan tài loa cho việc điểu chỉnh dễ dàng . vận dụng kỹ thuật mới tiết kiệm năng lượng cho thời kì dùng liên tiếp lên tới 8 giờ không chỉ có vậy còn có thể dùng bình ắc quy trong trường hợp hết pin chưa gồm nguồn điện trực tiếp tiện lợi cho các hàng ngũ phượt, dã ngoại ngoài trời.
+![](http://www.hanguyenaudio.com/resources//resources/upload/2016/11/feiyang%20a198/Loa-vali-keo-feiyang-a198-hcm.jpg)
 chiết khấu sốc cuối năm Hà Nguyễn Audio khuyến mại gần như những mặt hàng, cộng tặng kèm phổ biến quà bộ quà tặng kèm theo đáng giá như micro cao cấp,usb dịch vụ nhiều năm kinh nghiệm tận tình giao hàng tận nơi tphcm mua bán buôn lẻ trên toàn quốc.
-
+![](http://www.hanguyenaudio.com/resources//resources/upload/2016/11/feiyang%20a198/Loa-vali-keo-di-dong-hat-karaoke-feiyang-a198-chinh-hang.jpg)
 Tham khảo : http://www.hanguyenaudio.com/loa-keo-keo-631c.html
 ## Thông tin liên hệ mua loa kẹo kéo cao cấp A198
  
@@ -33,6 +36,6 @@ Tham khảo : http://www.hanguyenaudio.com/loa-keo-keo-631c.html
 * Click here : loa keo di dong0903.180.392 – 0162.992.1724 - 0938.002.553​
 * Đ/C: 202/15/6 Phạm Văn Hai, Phường 5, Quận Tân Bình, HCM - (Hẻm Chùa Khuông Việt), HỒ CHÍ MINH
 
-## Giao  Loa karaoke di động Feiyang A198 tận nơi trên toàn quốc
+## Giao   tận nơi trên toàn quốc
  
 _Giao hàng miễn phí bán kính 5km, giao hàng tận nơi tại các quận trên TPHCM, Quận 1, Quận 2, Quận 3, Quận 4, Quận 5, Quận 6, Quận 7, Quận 8, Quận 9, Quận 10, Quận 11, Quận 12, Quận Bình Tân, Quận Bình Thạnh, Quận Gò Vấp, Quận Phú Nhuận,  Quận Tân bình, Quận Tân Phú, Quận Thủ Đức, Huyện Bình Chánh, Huyện Cần Giờ,Huyện Củ Chi, Huyện Hóc Môn, Huyện Nhà Bè... và các tỉnh trên cả nước như: Tỉnh  An Giang, Bà Rịa - Vũng Tàu,Bắc Giang, Bắc Kạn, Bạc Liêu , Bắc Ninh, Bến Tre, Bình Định, Bình Dương, Bình Phước, Bình Thuận, Cà Mau, Cao Bằng. Đắk Lắk, Đắk Nông, Điện Biên, Đồng Nai,  Đồng Tháp, Gia Lai ,Hà Giang, Hà Nam, Hà Tĩnh,  Hải Dương,  Hậu Giang, Hòa Bình, Hưng Yên, Khánh Hòa, Kiên Giang, Kon Tum, Lai Châu , Lâm Đồng, Lạng Sơn, Lào Cai , Long An ,Nam Định,  Nghệ An, Ninh Bình, Ninh Thuận, Phú Thọ, Quảng Bình, Quảng Nam, Quảng Ngãi, Quảng Ninh, Quảng Trị, Sóc Trăng, Sơn La, Tây Ninh,Thái Bình, Thái Nguyên, Thanh Hóa, Thừa Thiên Huế, Tiền Giang, Trà Vinh, Tuyên Quang, Vĩnh Long, Vĩnh Phúc,Yên Bái, Phú Yên, Cần Thơ, Đà Nẵng, Hải Phòng, Hà Nội._
