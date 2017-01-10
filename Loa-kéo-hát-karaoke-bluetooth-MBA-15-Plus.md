@@ -2,7 +2,7 @@ Cải tiến mạnh hướng đến đáp ứng nhu cầu sử dụng của quý
 
 ![](https://3.bp.blogspot.com/-f_iw6v3pHvg/WHMU9pwlMtI/AAAAAAAAAwU/Aj4try3jDLUb8OQ0ap5DVX-gW2DGmws5wCEw/s640/LOA%2BKEO%2BDI%2BDONG.jpg)
 
-**## Thông tin sản phẩm loa vali kéo di động MBA DSP 15 PLUS :**
+## **Thông tin sản phẩm loa vali kéo di động MBA DSP 15 PLUS **
 
 Model : MBA DSP 15 PLUS
 
